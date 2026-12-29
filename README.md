@@ -1,2 +1,23 @@
-# pocketoops-games
-Official website of PocketOops Games
+# PocketOops Games
+
+Static GitHub Pages site for the root of main. Pushing main can publish the entire site, including the draft. Keep local pending approval.
+
+## Preview
+
+From the repository root run `python3 -m http.server 8123 --bind 127.0.0.1` and open http://127.0.0.1:8123/ in a browser. Stop with Ctrl+C. Open /404.html directly for local testing.
+
+## Files
+
+- index.html holds the studio home. Repeat the article in #games and create a corresponding game directory to add a title.
+- games/chickenrush/index.html contains the game details and two screenshot placeholders.
+- games/chickenrush/privacy/index.html contains the unpublished draft.
+- assets/css/style.css and assets/js/main.js provide layout and navigation.
+- assets/images/play.svg and farm.svg are original illustrations.
+- favicon.svg doubles as the studio mark.
+- 404.html handles missing pages on GitHub Pages.
+- .nojekyll enables static deployment.
+- app-ads.txt contains the proposed Google entry.
+
+## Before publishing
+
+Compare app-ads.txt byte for byte with the snippet from the correct AdMob account. Confirm the Google Play developer name, audience, age treatment, SDK data flows, consent controls, retention practices and privacy wording. Approve the draft separately before publishing. Replace placeholders with approved screenshots and confirm promotional copy. No store URL has been added.
