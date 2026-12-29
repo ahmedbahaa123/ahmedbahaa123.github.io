@@ -20,4 +20,4 @@ From the repository root run `python3 -m http.server 8123 --bind 127.0.0.1` and 
 
 ## Before publishing
 
-Compare app-ads.txt byte for byte with the snippet from the correct AdMob account. Confirm the Google Play developer name, audience, age treatment, SDK data flows, consent controls, retention practices and privacy wording. Approve the draft separately before publishing. Replace placeholders with approved screenshots and confirm promotional copy. No store URL has been added.
+Compare app-ads.txt byte for byte with the snippet from the correct AdMob account. The confirmed audience is children and adults aged 7+. The official rating awaits the Google Play questionnaire. Verify the Google Play developer name, neutral age screen, child and unknown-age safeguards, Families SDK eligibility, identifier restrictions, COPPA and GDPR handling, SDK data flows, consent controls, retention practices and privacy wording. Approve the draft separately before publishing. Replace placeholders with approved screenshots and confirm promotional copy. No store URL has been added.
