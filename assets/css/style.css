@@ -58,3 +58,14 @@ button{display:block;padding:8px 14px}nav{display:none}nav.open{display:flex;pos
 h1{font-size:clamp(39px,12.6vw,65px)}#games{padding-top:18px}
 article{padding:14px;gap:10px}article div{padding:12px}
 .pair{padding:32px 0}footer div{flex-wrap:wrap;padding:24px 0;gap:16px}footer .brand{width:100%}}
+
+/* ChickenRush promotional images */
+.rush-logo{max-width:190px}
+.game .rush-logo{max-width:265px}
+.worlds div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:16px;border-style:solid}
+.worlds h3{grid-column:1/-1;margin:12px 0 16px}
+.worlds img{border-radius:14px}
+@media(max-width:950px){
+  .rush-logo,.game .rush-logo{max-width:155px}
+  .worlds div{padding:10px;gap:8px}
+}
