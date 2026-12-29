@@ -69,3 +69,12 @@ article{padding:14px;gap:10px}article div{padding:12px}
   .rush-logo,.game .rush-logo{max-width:155px}
   .worlds div{padding:10px;gap:8px}
 }
+
+.combat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3%;margin:0;min-width:0}
+.combat img{border-radius:16px}
+.game h2{font-size:clamp(28px,3vw,40px);margin-bottom:16px}
+.tactics{max-width:75ch}
+.support{display:flex;align-items:center;gap:28px}
+.support .farm{max-width:175px}
+.support h2,.support p{margin:0 0 12px}
+@media(max-width:740px){.support{flex-direction:column;align-items:start}}

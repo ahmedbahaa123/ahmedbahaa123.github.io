@@ -28,4 +28,4 @@ Publishing this file does not enable ads in ChickenRush.
 
 ## Pending review before game release
 
-The intended audience is children and adults aged 7+. The official rating awaits the Google Play questionnaire. Verify the Google Play developer name, neutral age screen, child and unknown-age safeguards, Families SDK eligibility, identifier restrictions, COPPA and GDPR handling, SDK data flows, consent controls and retention practices. Obtain final implementation and compliance review before adopting the privacy policy. No store URL has been added.
+ChickenRush is intended for teens and adults aged 13+. Google Play’s content rating is separate. Startup age screening is disabled and unknown age does not imply adulthood. Google Mobile Ads and UMP are inactive. Verify packaged Android traffic, eligibility, teen and unknown-age protections, consent controls and data practices before activating any ads. The privacy draft requires final technical and privacy validation.
