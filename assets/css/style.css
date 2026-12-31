@@ -1,25 +1,25 @@
 *{box-sizing:border-box}
-body{margin:0;background:#10101c;color:#faf9ff;font:17px/1.6 system-ui,sans-serif}
+body{margin:0;background:#030424;color:#faf9ff;font:17px/1.6 system-ui,sans-serif}
 main,header div,footer div{width:min(1160px,89%);margin:auto}
-header,footer{background:#10101c;border-bottom:1px solid #ffffff15}
+header,footer{background:#030424;border-bottom:1px solid #ffffff15}
 header div,footer div,nav,.brand,.btn{display:flex;align-items:center;gap:38px}
 header div,footer div{min-height:86px}
-a{color:#c2a4ff;text-decoration:none;font-weight:700;overflow-wrap:anywhere}
-a:hover{color:#ffcf45}
+a{color:#57e9ee;text-decoration:none;font-weight:700;overflow-wrap:anywhere}
+a:hover{color:#ffad09}
 .brand{margin-right:auto;gap:6px;font-size:22px;font-weight:900;letter-spacing:-1px;color:white}
-.brand span,h3 span{color:#ad84ff}
+.brand span,h3 span{color:#ffad09}
 nav a,footer a,button{color:#eeeafa;font-size:15px;font-weight:600}
-.outline,button{border:1px solid #9367ed;padding:9px 21px;border-radius:25px;background:#211933}
-.outline span{color:#ba96ff;margin-left:6px}
+.outline,button{border:1px solid #9367ed;padding:9px 21px;border-radius:25px;background:#171344}
+.outline span{color:#41f4ed;margin-left:6px}
 button{display:none}
 .hero,.pair,article{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:5%}
-.hero{position:relative;isolation:isolate;padding:65px 0 73px;gap:0}
-.hero:before{content:"";position:absolute;inset:0 calc((100% - 100vw)/2);z-index:-1;background:radial-gradient(ellipse 45% 75% at 73% 51%,#6e34d273,transparent),radial-gradient(#ffffff0b 1px,transparent 1.5px) 0 0/23px 23px;border-bottom:1px solid #ffffff14}
-.label{color:#bc9aff;font-size:13px;letter-spacing:2px;font-weight:800;text-transform:uppercase}
+.hero{position:relative;isolation:isolate;padding:38px 0 46px;gap:0}
+.hero:before{content:"";position:absolute;inset:0 calc((100% - 100vw)/2);z-index:-1;background:radial-gradient(ellipse 45% 75% at 73% 51%,#5125b65c,transparent),radial-gradient(#ffffff0b 1px,transparent 1.5px) 0 0/23px 23px;border-bottom:1px solid #ffffff14}
+.label{color:#41f4ed;font-size:13px;letter-spacing:2px;font-weight:800;text-transform:uppercase}
 .label:before{content:"";display:inline-block;width:29px;height:3px;background:#8b5cf6;vertical-align:middle;margin-right:12px}
 h1,h2,h3{font-weight:900;letter-spacing:-.055em;line-height:1.05;margin:22px 0}
 h1{font-size:clamp(48px,6.15vw,81px)}
-em,h2 span{font-style:normal;color:#ffcf45}
+em,h2 span{font-style:normal;color:#ffad09}
 p{color:#c2bfd3;max-width:47ch;margin:20px 0 28px}
 .hero p{font-size:19px;max-width:42ch}
 .btn{width:fit-content;background:linear-gradient(125deg,#8b5cf6,#7038df);padding:14px 25px;border-radius:16px;color:white;gap:20px;box-shadow:0 7px 30px #793be636}
@@ -28,10 +28,10 @@ img:not(.brand img){width:100%;height:auto;display:block}
 #games{padding-top:46px}
 h2{font-size:clamp(34px,3.5vw,48px);margin-bottom:32px}
 h2 span{font-size:.62em;margin-left:14px;vertical-align:top}
-article,.worlds div{background:linear-gradient(120deg,#282040,#1a182d);border:1px solid #ffffff1c;border-radius:30px;padding:22px}
+article,.worlds div{background:linear-gradient(120deg,#211957,#0a1036);border:1px solid #ffffff1c;border-radius:30px;padding:22px}
 article div{padding:15px 5% 15px 0}
 .farm{border-radius:19px}
-small,b{display:inline-block;padding:5px 13px;border-radius:20px;font-size:13px;font-weight:750;background:#ffcf451a;color:#ffcf45}
+small,b{display:inline-block;padding:5px 13px;border-radius:20px;font-size:13px;font-weight:750;background:#ffad091a;color:#ffad09}
 b{background:#ffffff10;color:#dfd9f2}
 h3{font-size:40px}
 .pair{padding:70px 0;align-items:start}
@@ -45,16 +45,16 @@ h3{font-size:40px}
 .doc a{text-decoration:underline}
 footer{margin-top:60px;border-top:1px solid #ffffff15}
 @media(prefers-reduced-motion:no-preference){
-.console{animation:float 5s ease-in-out infinite}
+.studio-logo{animation:float 5s ease-in-out infinite}
 @keyframes float{50%{transform:translateY(-9px)}}
 .btn{transition:transform .2s}.btn:hover{transform:translateY(-3px)}}
 @media(max-width:950px){.hero p{font-size:16px}nav{gap:20px}article{gap:3%}h3{font-size:32px}.game h1{font-size:39px}}
 @media(max-width:740px){
-header div{min-height:72px;gap:5px}.brand{font-size:18px;gap:4px}.brand img{width:34px}
-button{display:block;padding:8px 14px}nav{display:none}nav.open{display:flex;position:absolute;top:72px;left:0;width:100%;padding:22px;background:#201933;z-index:2;flex-direction:column}
+header div{min-height:72px;gap:5px}.brand{font-size:18px;gap:4px}.brand img{width:34px;height:34px}
+button{display:block;padding:8px 14px}nav{display:none}nav.open{display:flex;position:absolute;top:72px;left:0;width:100%;padding:22px;background:#100d38;z-index:2;flex-direction:column}
 .hero,.pair,article{grid-template-columns:100%;gap:28px}
-.hero{padding:48px 0 22px;text-align:center}.hero:before{background:radial-gradient(ellipse 68% 36% at 50% 74%,#57269699,transparent)}
-.label{font-size:11px}.hero p,.btn,.console{margin-inline:auto}.console{max-width:410px}
+.hero{padding:36px 0 22px;text-align:center}.hero:before{background:radial-gradient(ellipse 68% 36% at 50% 74%,#57269699,transparent)}
+.label{font-size:11px}.hero p,.btn,.studio-logo{margin-inline:auto}.studio-logo{max-width:320px}
 h1{font-size:clamp(39px,12.6vw,65px)}#games{padding-top:18px}
 article{padding:14px;gap:10px}article div{padding:12px}
 .pair{padding:32px 0}footer div{flex-wrap:wrap;padding:24px 0;gap:16px}footer .brand{width:100%}}
@@ -78,3 +78,15 @@ article{padding:14px;gap:10px}article div{padding:12px}
 .support .farm{max-width:175px}
 .support h2,.support p{margin:0 0 12px}
 @media(max-width:740px){.support{flex-direction:column;align-items:start}}
+
+.brand img{border-radius:24%;width:2.25em;height:2.25em}
+.studio-logo{justify-self:center;max-width:475px;mix-blend-mode:screen}
+.btn:hover{color:white;filter:brightness(1.14)}
+@media(max-width:740px){
+  .studio-logo{max-width:310px}
+  .hero:has(.studio-logo){gap:12px}
+}
+@media(max-width:370px){
+  .brand{font-size:16px}
+  button{padding:7px 10px}
+}
