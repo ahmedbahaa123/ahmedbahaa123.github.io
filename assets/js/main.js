@@ -12,3 +12,10 @@ document.addEventListener('keydown', event => {
     menu.focus();
   }
 });
+
+const play = document.querySelector('.play-trailer');
+play?.addEventListener('click', () => {
+  const player = play.nextElementSibling.content.querySelector('iframe');
+  play.replaceWith(player);
+  player.focus();
+}, {once: true});
